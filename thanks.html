@@ -11,12 +11,17 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 <style>
-  body { margin: 0; background: #F7F3F2; color: #2E2430; font-family: Inter, system-ui, sans-serif; }
-  .wrap { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; padding: 24px 16px; text-align: center; }
+  body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; background: #F7F3F2; color: #2E2430; font-family: Inter, system-ui, sans-serif; }
+  .wrap { flex: 1 1 auto; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; padding: 24px 16px; text-align: center; }
   .wordmark { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 30px; letter-spacing: 0.08em; font-weight: 500; }
   h1 { margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 40px; }
   p { margin: 0; color: #5E4E5B; font-size: 16px; }
   a { color: #6E4F6A; }
+  footer {
+    padding: 24px 16px; border-top: 1px solid #E6DCE2; font-size: 13px; color: #6B5D68;
+    display: flex; justify-content: center; align-items: center; gap: 10px;
+  }
+  footer img { display: block; }
 </style>
 </head>
 <body>
@@ -26,5 +31,9 @@
   <p>We will tell you when Nuvori is ready.</p>
   <p><a href="/">Back to Nuvori</a></p>
 </div>
+<footer>
+  <img src="/favicon.svg" alt="Nuvori" width="28" height="28">
+  <span>© 2026 Nuvori</span>
+</footer>
 </body>
 </html>
