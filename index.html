@@ -82,7 +82,11 @@
   }
   button:hover { background: var(--accent-dark); }
   .note { margin: 0; font-size: 14px; color: var(--muted); }
-  footer { padding: 24px 16px; text-align: center; border-top: 1px solid var(--line); font-size: 13px; color: #6B5D68; }
+  footer {
+    padding: 24px 16px; border-top: 1px solid var(--line); font-size: 13px; color: #6B5D68;
+    display: flex; justify-content: center; align-items: center; gap: 10px;
+  }
+  footer img { display: block; }
   @media (max-width: 680px) {
     .panel { height: 340px; }
   }
@@ -114,7 +118,10 @@
       </form>
     </section>
   </main>
-  <footer>© 2026 Nuvori</footer>
+  <footer>
+    <img src="/favicon.svg" alt="Nuvori" width="28" height="28">
+    <span>© 2026 Nuvori</span>
+  </footer>
 </div>
 <script>
   // Sign-ups go to a Google Form, which saves them to a linked Google Sheet.
